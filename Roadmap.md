@@ -7,4 +7,4 @@
 - Discuss Permutations class, should this be a class method in Permutation?
 - Moving Permutations class into avoidance class as avoidance class of empty set. 
 - Rename avoidance class to Permutations.
-- Struct needs fixing.
+- ~~Struct needs fixing.~~
